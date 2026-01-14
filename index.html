@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <h1>🐦 Flappy Bird</h1>
+            <p>Press SPACE or Click to Fly | Right Arrow for Nitro (5s invincible straight flight)</p>
+            <p>Avoid obstacles and reach the finish line!</p>
+            <button id="start-btn">Start Game</button>
+        </div>
+
+        <!-- Game Canvas -->
+        <canvas id="game-canvas"></canvas>
+
+        <!-- Score Display -->
+        <div id="score-display">
+            <span>Score: <span id="score">0</span></span>
+            <span>Obstacles Left: <span id="obstacles-left">3</span></span>
+        </div>
+
+        <!-- Lose Screen -->
+        <div id="lose-screen" class="screen hidden">
+            <img id="lose-image" src="" alt="Game Over">
+            <h1>Game Over!</h1>
+            <p>Your Score: <span id="final-score-lose">0</span></p>
+            <button id="retry-btn-lose">Try Again</button>
+        </div>
+
+        <!-- Win Screen -->
+        <div id="win-screen" class="screen hidden">
+            <img id="win-image" src="" alt="You Win!">
+            <h1>🎉 You Win! 🎉</h1>
+            <p>Final Score: <span id="final-score-win">0</span></p>
+            <button id="retry-btn-win">Play Again</button>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="background-music" loop></audio>
+    <audio id="lose-sound"></audio>
+    <audio id="win-sound"></audio>
+
+    <script src="js/config.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
